@@ -1,0 +1,19 @@
+{
+  "env": {
+    "GATE_VAULTS": "C:\\path\\to\\your\\knowledge-base",
+    "GATE_STATE_DIR": "C:\\Users\\you\\.claude\\gate-state"
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit|NotebookEdit|mcp__obsidian__create_note|mcp__obsidian__update_note|mcp__obsidian__batch_create|mcp__obsidian__delete_note",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"C:\\path\\to\\obsidian-gate.js\""
+          }
+        ]
+      }
+    ]
+  }
+}

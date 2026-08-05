@@ -21,18 +21,6 @@
 | 非 raw/ 写入 | 🟢 放行 |
 | 新建 wiki 笔记未标 `#primary / #secondhand / 来源：` | 🟡 提醒（不阻断） |
 
-## 使用截图
-
-AI 想改 `raw/` 已有文件，被门卫当场挡下：
-
-![门卫拦截](./docs/screenshots/block.png)
-
-用户确认后重试同一文件，一次性放行：
-
-![一次性放行](./docs/screenshots/allow.png)
-
-> 截图放进 `docs/screenshots/` 目录即可（我用的是终端里 Claude 报出的阻断警告）。
-
 ## 安装
 
 1. 把 `obsidian-gate.js` 放到任意位置（如 `~/.claude/hooks/obsidian-gate.js`）。
